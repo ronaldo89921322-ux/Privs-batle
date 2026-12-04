@@ -1,0 +1,16 @@
+{
+  "name": "battle-privs-server",
+  "version": "1.0.0",
+  "description": "Servidor multiplayer em tempo real (HTTP + WebSocket) do jogo BATTLE PRIVS",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
